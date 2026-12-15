@@ -1,3 +1,17 @@
+# BigStream | Video discovery
+
+**[Open the StreamBox prototype and setup guide](https://github.com/OnlineAnuragMishra/gobigstream/tree/codex/streambox-discovery-prototype)**
+
+The prototype branch brings together YouTube search, live broadcasts, topic feeds and embedded playback. This default branch contains the original Next.js starter.
+
+## Explore the prototype
+
+1. Check out the linked branch and follow its README to configure the YouTube Data API key on the server.
+2. Browse a topic feed, search for a video and try playback in the embedded player.
+3. Compare the metadata returned by search with the playback options available for the selected video.
+
+## Default branch
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
