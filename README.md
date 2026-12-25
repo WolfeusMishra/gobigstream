@@ -1,5 +1,7 @@
 # BigStream | Video discovery
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 **[Open the StreamBox prototype and setup guide](https://github.com/OnlineAnuragMishra/gobigstream/tree/codex/streambox-discovery-prototype)**
 
 The prototype branch brings together YouTube search, live broadcasts, topic feeds and embedded playback. This default branch contains the original Next.js starter.
