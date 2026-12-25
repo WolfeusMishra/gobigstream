@@ -1,5 +1,7 @@
 # StreamBox
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 StreamBox is a video discovery prototype for finding videos across platforms in one place. The homepage now uses YouTube API content for its featured video, live broadcasts, popular videos, recent #shorts results, and four topic feeds. Search and playback use YouTube's official Data API and embedded player.
 
 ## YouTube API setup
